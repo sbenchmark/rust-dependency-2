@@ -2,6 +2,11 @@
 name = "rust-dependency-2"
 version = "1.0.0"
 edition = "2024"
+description = "a simple dependency that self-references and can be used for testing/debugging"
+readme="README.md"
+repository="https://github.com/sbenchmark/rust-dependency-2"
+license="MIT"
+
 
 [dependencies]
-rust-dependency-1="=1.1.0" # let's put a pin in it
+rust-dependency-1="=1.0.0" # given that cargo tries a upgrade per default - enforcing that this behavior must not occur here

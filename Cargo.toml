@@ -1,6 +1,6 @@
 [package]
 name = "rust-dependency-2"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 description = "a simple dependency that self-references and can be used for testing/debugging"
 readme="README.md"
@@ -9,4 +9,4 @@ license="MIT"
 
 
 [dependencies]
-rust-dependency-1="=1.0.0" # given that cargo tries a upgrade per default - enforcing that this behavior must not occur here
+rust-dependency-1="=1.0.1" # given that cargo tries a upgrade per default - enforcing that this behavior must not occur here
